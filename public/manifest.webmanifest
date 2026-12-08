@@ -1,0 +1,9 @@
+{
+  "name": "Muhammad Zaeem Khaliq · Software Engineer",
+  "short_name": "Zaeem Khaliq",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4faf5",
+  "theme_color": "#207437",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

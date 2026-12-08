@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Zaeem Khaliq · Software Engineer</title>
+    <meta
+      name="description"
+      content="Muhammad Zaeem Khaliq: software engineer with 4+ years of full stack experience in React, TypeScript, Node.js, Azure, GCP and DevOps."
+    />
+    <meta name="author" content="Muhammad Zaeem Khaliq" />
+    <meta name="theme-color" content="#1d6832" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#207437" media="(prefers-color-scheme: light)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Muhammad Zaeem Khaliq · Software Engineer" />
+    <meta
+      property="og:description"
+      content="Full stack engineer building fast, accessible web products, from the UI to the cloud."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Apply the saved or system theme before first paint to avoid a flash. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p style="padding: 2rem; font-family: system-ui, sans-serif">
+        This portfolio needs JavaScript enabled to display.
+      </p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

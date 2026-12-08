@@ -1,70 +1,44 @@
-# Getting Started with Create React App
+# Muhammad Zaeem Khaliq — Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio site built with **React 19 + TypeScript + Vite**.
 
-## Available Scripts
+## Scripts
 
-In the project directory, you can run:
+| Command             | What it does                                     |
+| ------------------- | ------------------------------------------------ |
+| `npm run dev`       | Start the dev server                             |
+| `npm run build`     | Typecheck and build to `build/`                  |
+| `npm run preview`   | Serve the production build locally               |
+| `npm run lint`      | ESLint (incl. `jsx-a11y` accessibility rules)    |
+| `npm run typecheck` | TypeScript only                                  |
 
-### `npm start`
+## Editing content
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+All content lives in [`src/data/profile.ts`](src/data/profile.ts): profile, experience, skills,
+education and links. Components only render it.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- **Profile photo:** add an image to `public/` (e.g. `public/profile.jpg`) and set `photo: '/profile.jpg'`.
+- **Résumé:** replace `public/resume.pdf` (used by the "Download résumé" button).
 
-### `npm test`
+## Structure
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```
+src/
+  components/   Section components (Header, Hero, About, Experience, Skills, Education, Contact, Footer)
+  hooks/        useTheme, useActiveSection, useReveal
+  data/         profile.ts — site content
+  styles/       global.css — design tokens (dark/light green theme) and layout
+```
 
-### `npm run build`
+## Accessibility
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Skip link, semantic landmarks and headings, keyboard-operable mobile menu (Escape to close),
+visible focus rings, AA colour contrast in both themes, `prefers-reduced-motion` and
+`forced-colors` support, and a theme toggle that respects the system preference.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Deployment
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+The build outputs to `build/`, which both hosting setups deploy from:
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
-
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- **Firebase Hosting** — `firebase.json`, `.firebaserc`, `.github/workflows/firebase-hosting-*.yml`
+- **Azure Static Web Apps** — `.github/workflows/azure-static-web-apps-*.yml`
